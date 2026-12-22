@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 356">
+<defs><pattern id="dot" width="16" height="16" patternUnits="userSpaceOnUse"><circle cx="8" cy="8" r="1" fill="#bdd8cf"/></pattern></defs>
+<rect width="460" height="356" fill="#ebf6f0"/><rect width="460" height="356" fill="url(#dot)"/>
+<g font-family="Consolas, monospace" fill="#144e49" font-size="18">
+<text x="24" y="34" font-size="13" letter-spacing="1">FIG. 01</text>
+<path d="M150 56h48m-24 0v34m0 52v62m0 52v36m-22 0h44m-36 8h28m-21 8h14m-7-135h112" stroke="#115f59" stroke-width="3" fill="none"/>
+<g fill="#fff" stroke="#115f59" stroke-width="3"><rect x="162" y="90" width="24" height="52"/><rect x="162" y="204" width="24" height="52"/></g>
+<circle cx="174" cy="173" r="5" fill="#115f59"/><circle cx="286" cy="173" r="6" stroke="#115f59" stroke-width="3" fill="#fff"/>
+<text x="174" y="40" text-anchor="middle" font-weight="bold">3.3 V</text><text x="120" y="122">R1</text><text x="120" y="236">R2</text>
+<text x="207" y="122">10 kΩ</text><text x="207" y="236">10 kΩ</text>
+<rect x="304" y="151" width="104" height="44" rx="8" fill="#ffdb88"/>
+<text x="356" y="180" text-anchor="middle" font-weight="bold" font-size="21">1.65 V</text>
+<text x="174" y="335" text-anchor="middle" font-size="16">GND</text><text x="434" y="333" text-anchor="end" font-size="12" letter-spacing="1">VOLTAGE DIVIDER</text></g></svg>
