@@ -10,7 +10,11 @@ export default defineConfig({
   title: '硬件手记',
   description: '从电路原理到桌面实验，记录硬件学习过程。',
   themeConfig: {
-    nav: [{ text: '首页', link: '/' }, { text: '全部笔记', link: '/#notes' }],
+    nav: [
+      { text: '首页', link: '/' },
+      { text: '全部笔记', link: '/#notes' },
+      { text: 'ai收集知识解惑', link: '/ai-qa/' }
+    ],
     search: { provider: 'local', options: { translations: {
       button: { buttonText: '搜索笔记', buttonAriaLabel: '搜索笔记' },
       modal: { noResultsText: '没有匹配的笔记', resetButtonTitle: '清空',
